@@ -1,0 +1,5 @@
+Dataset,Model,CV R2,Test MAE,Test R2,Best Parameters
+House Pricing,Linear Regression,0.7552,18289.1,0.8868,{'model__fit_intercept': False}
+House Pricing,Random Forest,0.8469,17746.1,0.8863,"{'model__n_estimators': 150, 'model__min_samples_split': 5, 'model__min_samples_leaf': 1, 'model__max_features': 0.7, 'model__max_depth': 10}"
+Student Performance,Decision Tree,0.4821,1.59,0.5458,"{'model__min_samples_split': 2, 'model__min_samples_leaf': 2, 'model__max_depth': 5}"
+Student Performance,Random Forest,0.6429,1.03,0.6947,"{'model__n_estimators': 100, 'model__min_samples_split': 5, 'model__min_samples_leaf': 4, 'model__max_features': 0.7, 'model__max_depth': 20}"

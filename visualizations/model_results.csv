@@ -1,0 +1,10 @@
+Dataset,Model,Metric,Score,Experiment ID
+Iris,KNN,Accuracy,95.42,5
+Titanic,Logistic Regression,Accuracy,80.45,6
+Titanic,Decision Tree,Accuracy,76.54,7
+Titanic,Random Forest,Accuracy,81.56,8
+House Pricing,Linear Regression,R2 Score,0.8867,9
+House Pricing,Random Forest,R2 Score,0.8946,10
+Student Performance,Decision Tree,R2 Score,0.4932,11
+Student Performance,Random Forest,R2 Score,0.6712,12
+Mall Customers,K-Means,Silhouette Score,0.4166,13

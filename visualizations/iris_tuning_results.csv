@@ -1,0 +1,4 @@
+Dataset,Model,CV Accuracy (%),Test Accuracy (%),Best Parameters
+Iris,Decision Tree,93.96,96.67,"{'model__criterion': 'entropy', 'model__max_depth': 6, 'model__min_samples_split': 2}"
+Iris,Random Forest,95.0,96.67,"{'model__max_depth': None, 'model__max_features': 'sqrt', 'model__min_samples_split': 2, 'model__n_estimators': 200}"
+Iris,KNN,95.73,95.42,"{'model__n_neighbors': 7, 'model__p': 1, 'model__weights': 'distance'}"

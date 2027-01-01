@@ -1,0 +1,4 @@
+Dataset,Model,CV Accuracy (%),Test Accuracy (%),Best Parameters
+Titanic,Logistic Regression,80.2,79.33,"{'model__C': 0.1, 'model__class_weight': None, 'model__solver': 'lbfgs'}"
+Titanic,Decision Tree,81.89,78.21,"{'model__criterion': 'gini', 'model__max_depth': 5, 'model__min_samples_split': 5}"
+Titanic,Random Forest,82.59,79.89,"{'model__max_depth': 10, 'model__max_features': None, 'model__min_samples_split': 5, 'model__n_estimators': 200}"
